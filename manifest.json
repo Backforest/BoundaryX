@@ -1,0 +1,8 @@
+{
+  "name": "BoundaryX",
+  "short_name": "BoundaryX",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#000",
+  "theme_color": "#0f2027"
+}
